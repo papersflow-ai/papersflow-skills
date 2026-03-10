@@ -1,10 +1,10 @@
-# papersflow-claude-skills
+# papersflow-skills
 
-`papersflow-claude-skills` is a Claude Code plugin repo that packages reusable PapersFlow workflows on top of the hosted `papersflow-mcp` server.
+`papersflow-skills` packages reusable PapersFlow research workflows on top of the hosted `papersflow-mcp` server.
 
 It is designed for:
 
-- Claude Code users who want guided research workflows instead of raw tool discovery
+- agent and assistant clients that benefit from guided research workflows instead of raw tool discovery
 - Anthropic skill review, with a public GitHub URL that clearly shows the packaged skills
 - PapersFlow users who want Claude to automatically choose the right MCP tools for literature search, citation mapping, and DeepScan monitoring
 
@@ -66,10 +66,10 @@ This skill guides Claude toward these `papersflow-mcp` tools:
 - `summarize_evidence`
 - `run_python_plot`
 
-## Install For Local Testing
+## Install For Local Testing In Claude Code
 
 ```bash
-claude --plugin-dir ./papersflow-claude-skills
+claude --plugin-dir ./papersflow-skills
 ```
 
 Once Claude Code starts:
@@ -80,10 +80,10 @@ Once Claude Code starts:
 
 ## Expected Skill Names
 
-With the current plugin manifest, the skills appear as:
+With the current plugin manifest, the skills appear in Claude Code as:
 
-- `/papersflow-research-skills:research-briefing`
-- `/papersflow-research-skills:deepscan-monitor`
+- `/papersflow-skills:research-briefing`
+- `/papersflow-skills:deepscan-monitor`
 
 ## OAuth And Access
 

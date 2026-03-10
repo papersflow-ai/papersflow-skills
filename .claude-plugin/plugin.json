@@ -1,10 +1,10 @@
 {
-  "name": "papersflow-research-skills",
-  "description": "Claude Code plugin with guided PapersFlow research and DeepScan workflows backed by papersflow-mcp.",
+  "name": "papersflow-skills",
+  "description": "Plugin with guided PapersFlow research and DeepScan workflows backed by papersflow-mcp.",
   "version": "1.0.0",
   "author": {
     "name": "PapersFlow"
   },
   "homepage": "https://papersflow.ai",
-  "repository": "https://github.com/papersflow-ai/papersflow-claude-skills"
+  "repository": "https://github.com/papersflow-ai/papersflow-skills"
 }
