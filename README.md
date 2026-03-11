@@ -12,9 +12,11 @@ It is designed for:
 
 - a Claude Code plugin manifest in `.claude-plugin/plugin.json`
 - a bundled remote MCP configuration in `.mcp.json`
-- two initial skills:
+- four skills:
   - `research-briefing`
   - `deepscan-monitor`
+  - `citation-verifier`
+  - `comparative-synthesis`
 
 ## Included MCP Server
 
@@ -66,6 +68,34 @@ This skill guides Claude toward these `papersflow-mcp` tools:
 - `summarize_evidence`
 - `run_python_plot`
 
+### `citation-verifier`
+
+Use when the user wants:
+
+- a DOI, URL, arXiv ID, or citation string verified
+- a normalized, enriched paper record from a raw identifier
+- a quick check without running a full literature search
+
+This skill guides Claude toward these `papersflow-mcp` tools:
+
+- `verify_citation`
+- `fetch`
+
+### `comparative-synthesis`
+
+Use when the user wants:
+
+- cross-run comparison of multiple DeepScan reports
+- a unified summary from several research sessions
+- trend analysis or gap identification across completed runs
+- side-by-side visualizations from report data
+
+This skill guides Claude toward these `papersflow-mcp` tools:
+
+- `summarize_evidence`
+- `get_deepscan_report`
+- `run_python_plot`
+
 ## Install For Local Testing In Claude Code
 
 ```bash
@@ -84,6 +114,8 @@ With the current plugin manifest, the skills appear in Claude Code as:
 
 - `/papersflow-skills:research-briefing`
 - `/papersflow-skills:deepscan-monitor`
+- `/papersflow-skills:citation-verifier`
+- `/papersflow-skills:comparative-synthesis`
 
 ## OAuth And Access
 
