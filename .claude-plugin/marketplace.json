@@ -1,0 +1,44 @@
+{
+  "name": "papersflow-skills",
+  "owner": {
+    "name": "PapersFlow",
+    "email": "developer@papersflow.ai"
+  },
+  "metadata": {
+    "description": "Guided research skills for academic paper discovery, citation graphs, and deep research workflows backed by papersflow-mcp.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "papersflow-skills",
+      "source": "./",
+      "description": "Four guided research skills (literature briefing, citation verification, DeepScan monitoring, comparative synthesis) backed by a hosted MCP server.",
+      "version": "1.0.0",
+      "author": {
+        "name": "PapersFlow",
+        "email": "developer@papersflow.ai"
+      },
+      "homepage": "https://papersflow.ai",
+      "repository": "https://github.com/papersflow-ai/papersflow-skills",
+      "license": "MIT",
+      "keywords": [
+        "research",
+        "academic",
+        "citation",
+        "literature-search",
+        "deepscan",
+        "mcp",
+        "papers",
+        "science"
+      ],
+      "category": "research",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "mcp",
+        "model-context-protocol",
+        "research-tool"
+      ]
+    }
+  ]
+}

@@ -3,8 +3,20 @@
   "description": "Plugin with guided PapersFlow research and DeepScan workflows backed by papersflow-mcp.",
   "version": "1.0.0",
   "author": {
-    "name": "PapersFlow"
+    "name": "PapersFlow",
+    "email": "developer@papersflow.ai"
   },
   "homepage": "https://papersflow.ai",
-  "repository": "https://github.com/papersflow-ai/papersflow-skills"
+  "repository": "https://github.com/papersflow-ai/papersflow-skills",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "academic",
+    "citation",
+    "literature-search",
+    "deepscan",
+    "mcp",
+    "papers",
+    "science"
+  ]
 }
